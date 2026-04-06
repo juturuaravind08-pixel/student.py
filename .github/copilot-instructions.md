@@ -1,0 +1,4 @@
+- Scaffold and maintain the TutorConnect project structure.
+- Use `backend/` for Node.js Express API and `frontend/` for React UI.
+- Keep README and README instructions updated.
+- No external links unless requested.
